@@ -16,3 +16,8 @@ Folder structure
 /power bi
 /reports
 /ai agent
+
+## Live AI Analytics Assistant
+The deployed application is available at:
+
+https://techsolve-ai-analytics.onrender.com/

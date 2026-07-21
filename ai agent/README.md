@@ -19,3 +19,8 @@ Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+
+## Live AI Analytics Assistant
+The deployed application is available at:
+
+https://techsolve-ai-analytics.onrender.com/
